@@ -7,6 +7,11 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent_servers": {
+    "codex-acp": {
+      "type": "registry"
+    }
+  },
   "ui_font_family": "UDEV Gothic",
   "buffer_font_family": "UDEV Gothic NF",
   "buffer_font_size": 17,
@@ -90,6 +95,7 @@
     "diagnostic_badges": true,
     "default_width": 240.0,
     "dock": "left",
+    "sort_order": "unicode"
   },
   "outline_panel": {
     "dock": "right",
