@@ -18,3 +18,9 @@ clipboard-paste-protection = true
 
 term = xterm-256color
 env = LANG=ja_JP.UTF-8
+
+# Ctrl+Enterを端末内のアプリケーションに渡す
+keybind = ctrl+enter=unbind
+
+# 全画面表示の切り替えをF11に変更
+keybind = f11=toggle_fullscreen
