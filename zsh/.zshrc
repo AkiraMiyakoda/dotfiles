@@ -12,6 +12,8 @@ setopt hist_verify
 zstyle ':completion:*' history-size $HISTSIZE
 zstyle ':completion:*' save-history $SAVEHIST
 bindkey '^R' history-incremental-search-backward
+bindkey "^[[1;5C" forward-word
+bindkey "^[[1;5D" backward-word
 
 # Colors
 export TERM=xterm-256color
@@ -48,3 +50,10 @@ command -v docker >/dev/null 2>&1 && export TARGETPLATFORM=$(docker system info 
 
 # Enable GPG to accept passphrase
 export GPG_TTY=$(tty)
+
+# Codex CLI clipboard workaround for Zed
+if [[ "${ZED_TERM:-}" == "true" ]]; then
+    alias codex='env -u WAYLAND_DISPLAY codex'
+fi
+
+. "$HOME/.local/bin/env"

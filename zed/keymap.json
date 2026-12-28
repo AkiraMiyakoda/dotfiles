@@ -19,4 +19,10 @@
             "shift-alt-down": "editor::DuplicateLineDown",
         },
     },
+    {
+        "context": "Terminal",
+        "bindings": {
+            "ctrl-enter": ["terminal::SendText", "\u001b[13;5u"],
+        },
+    },
 ]
